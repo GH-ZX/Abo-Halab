@@ -102,7 +102,7 @@ a { color: inherit; text-decoration: none; }
 
 .bar {
   position: fixed; top: 0; inset-inline: 0; z-index: 10;
-  display: flex; justify-content: space-between;
+  display: flex; justify-content: flex-end;
   padding: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
   pointer-events: none;
 }
@@ -119,7 +119,6 @@ a { color: inherit; text-decoration: none; }
   font-weight: 600; font-size: 14px; letter-spacing: 0.02em;
   animation: fade 0.8s 0.9s var(--ease) both;
 }
-.round [lang="ar"], #lang span { font-family: "Plex", system-ui, sans-serif; }
 .i-sun, .i-moon { transition: transform 0.5s var(--spring), opacity 0.3s; }
 [data-theme="light"] .i-sun, [data-theme="dark"] .i-moon { position: absolute; opacity: 0; transform: rotate(-90deg) scale(0.4); }
 #mode { position: relative; }
@@ -173,11 +172,9 @@ a { color: inherit; text-decoration: none; }
 
 .name {
   margin: 0;
-  font-family: "Kufi", "Plex", serif; font-weight: 600;
-  font-size: clamp(38px, 11vw, 50px); line-height: 1.4; letter-spacing: 0;
-  word-spacing: 0.18em;
+  font-family: "Plex", system-ui, sans-serif; font-weight: 600;
+  font-size: clamp(40px, 12vw, 54px); line-height: 1.45; letter-spacing: 0;
 }
-[data-lang="en"] .name { letter-spacing: -0.01em; word-spacing: 0; line-height: 1.25; }
 .tagline { margin: 8px 0 0; max-width: 32ch; color: var(--muted); font-size: 15.5px; text-wrap: balance; }
 
 .services {
@@ -213,10 +210,12 @@ a { color: inherit; text-decoration: none; }
 .brand--tiktok { background: #111; }
 .brand--tiktok svg { filter: drop-shadow(-1.2px -1px 0 #25F4EE) drop-shadow(1.2px 1px 0 #FE2C55); }
 [data-theme="dark"] .brand--tiktok { background: #000; box-shadow: 0 0 0 1px #2E3326; }
+.brand--whatsapp { background: #25D366; }
+.brand--whatsapp svg { width: 26px; height: 26px; }
 .brand--facebook { background: #1877F2; }
 .brand--facebook svg { width: 27px; height: 27px; transform: translateY(2px); }
 
-/* ---------- Telegram ---------- */
+/* ---------- WhatsApp and Telegram ---------- */
 
 .feature {
   position: relative; overflow: hidden; isolation: isolate;
@@ -228,6 +227,10 @@ a { color: inherit; text-decoration: none; }
   box-shadow: var(--shadow);
 }
 [dir="rtl"] .feature { padding: 16px 14px 16px 16px; }
+.feature + .feature { margin-top: 10px; }
+/* WhatsApp is the line customers use most: a touch of its green marks it. */
+.feature--main { border-color: color-mix(in srgb, #25D366 38%, var(--line)); background: linear-gradient(180deg, color-mix(in srgb, #25D366 7%, var(--surface)), var(--surface)); }
+.feature--main .feature__go { background: #1FAF55; color: #fff; }
 .feature__text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .feature__title { font-weight: 600; font-size: 17px; line-height: 1.35; }
 .feature__handle { color: var(--muted); font-size: 14px; unicode-bidi: isolate; text-align: start; }
@@ -246,7 +249,6 @@ a { color: inherit; text-decoration: none; }
   display: flex; align-items: center; gap: 12px;
   font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: var(--muted);
 }
-[data-lang="en"] .heading { text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; }
 .heading::after { content: ""; flex: 1; height: 1px; background: linear-gradient(to var(--to, left), var(--line), transparent); }
 [dir="ltr"] .heading::after { --to: right; }
 
