@@ -11,13 +11,19 @@
       langAria: "English",
       modeAria: "تبديل الوضع الفاتح والداكن",
       name: "أبو حلب",
-      tagline: "أهلاً بك، اختر الطريقة الأنسب لك وتواصل معي.",
-      telegram: "راسلني على تلغرام",
-      follow: "تابعني",
+      nameFancy: "أبُـو حَـلَـب",
+      tagline: "شحن ألعاب وتطبيقات، خدمات رقمية واشتراكات ذكاء اصطناعي.",
+      svcGames: "ألعاب",
+      svcApps: "تطبيقات",
+      svcServices: "خدمات",
+      svcAi: "ذكاء اصطناعي",
+      contact: "تواصل معنا",
+      telegram: "راسلنا على تلغرام",
+      follow: "تابعنا",
       instagram: "إنستغرام",
       tiktok: "تيك توك",
       facebook: "فيسبوك",
-      facebookMeta: "الحساب الشخصي",
+      facebookMeta: "صفحتنا",
       payHeading: "الدفع",
       shamcash: "شام كاش",
       payNote: "امسح الرمز من تطبيق شام كاش لتحويل المبلغ مباشرة.",
@@ -38,13 +44,19 @@
       langAria: "العربية",
       modeAria: "Switch light and dark mode",
       name: "Abo Halab",
-      tagline: "Welcome. Pick whichever way suits you and get in touch.",
-      telegram: "Message me on Telegram",
-      follow: "Follow me",
+      nameFancy: "Abo Halab",
+      tagline: "Game and app top-ups, digital services and AI subscriptions.",
+      svcGames: "Games",
+      svcApps: "Apps",
+      svcServices: "Services",
+      svcAi: "AI",
+      contact: "Get in touch",
+      telegram: "Message us on Telegram",
+      follow: "Follow us",
       instagram: "Instagram",
       tiktok: "TikTok",
       facebook: "Facebook",
-      facebookMeta: "Profile",
+      facebookMeta: "Our page",
       payHeading: "Payment",
       shamcash: "ShamCash",
       payNote: "Scan the code in the ShamCash app to send the money directly.",
@@ -96,7 +108,7 @@
 
   function setMeta(mode) {
     document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
-      m.setAttribute("content", mode === "dark" ? "#11130D" : "#F1EADC");
+      m.setAttribute("content", mode === "dark" ? "#071012" : "#EDF2EF");
     });
   }
 

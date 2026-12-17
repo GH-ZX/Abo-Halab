@@ -1,4 +1,4 @@
-/* Abo Halab: Aleppo limestone and laurel, with the eight-point star. */
+/* Abo Halab: deep teal and brass, with the eight-point star. */
 
 @font-face { font-family: "Kufi"; font-weight: 600; font-display: swap; src: url("assets/fonts/kufi-arabic-600.woff2") format("woff2");
   unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC; }
@@ -18,19 +18,19 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
 
 :root {
-  --bg: #F1EADC;
-  --surface: #FBF7EE;
-  --surface-2: #F4EDDF;
-  --ink: #22241B;
-  --muted: #6C695A;
-  --line: #DCD1BC;
-  --pattern: #D3C7AE;
-  --laurel: #4F5F28;
-  --laurel-soft: #E3E5CD;
-  --on-laurel: #FBF7EE;
-  --gold: #9C6A27;
-  --glow: rgba(214, 168, 92, 0.32);
-  --shadow: 0 1px 0 rgba(255, 255, 255, 0.75) inset, 0 14px 32px -22px rgba(70, 55, 20, 0.55), 0 2px 6px -3px rgba(70, 55, 20, 0.18);
+  --bg: #EDF2EF;
+  --surface: #FFFFFF;
+  --surface-2: #F3F7F5;
+  --ink: #0F1F1F;
+  --muted: #5A6B69;
+  --line: #D5E0DB;
+  --pattern: #D0DDD7;
+  --accent: #0E6B61;
+  --accent-soft: #DCEEE8;
+  --on-accent: #FFFFFF;
+  --gold: #B07D2B;
+  --glow: rgba(63, 196, 168, 0.22);
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 14px 32px -22px rgba(10, 50, 45, 0.45), 0 2px 6px -3px rgba(10, 50, 45, 0.14);
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   --radius: 22px;
@@ -38,18 +38,18 @@
 }
 
 [data-theme="dark"] {
-  --bg: #11130D;
-  --surface: #1A1D14;
-  --surface-2: #20241A;
-  --ink: #EEE7D7;
-  --muted: #A49F8A;
-  --line: #2E3326;
-  --pattern: #262B1E;
-  --laurel: #AEBE6E;
-  --laurel-soft: #2A3019;
-  --on-laurel: #151809;
-  --gold: #DDAA5E;
-  --glow: rgba(221, 170, 94, 0.16);
+  --bg: #071012;
+  --surface: #0E1A1C;
+  --surface-2: #132326;
+  --ink: #E8F2EF;
+  --muted: #91A6A2;
+  --line: #1D3033;
+  --pattern: #122427;
+  --accent: #4ED3B6;
+  --accent-soft: #10302C;
+  --on-accent: #04211D;
+  --gold: #E4B661;
+  --glow: rgba(78, 211, 182, 0.13);
   --shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 16px 34px -22px rgba(0, 0, 0, 0.9), 0 2px 6px -3px rgba(0, 0, 0, 0.5);
   color-scheme: dark;
 }
@@ -140,7 +140,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Hero ---------- */
 
-.hero { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding-bottom: 6px; }
 
 .mark { position: relative; width: 148px; height: 148px; display: grid; place-items: center; margin-bottom: 18px; }
 .mark svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
@@ -148,7 +148,7 @@ a { color: inherit; text-decoration: none; }
   fill: none; stroke: var(--gold); stroke-width: 1.2; stroke-dasharray: 1.2 7.2; stroke-linecap: round; opacity: 0.7;
   transform-origin: 100px 100px; animation: spin 90s linear infinite;
 }
-.mark__fill { fill: var(--surface); filter: drop-shadow(0 10px 18px rgba(70, 55, 20, 0.18)); animation: star-in 1s 0.15s var(--spring) both; transform-origin: 100px 100px; }
+.mark__fill { fill: var(--surface); filter: drop-shadow(0 10px 18px rgba(10, 50, 45, 0.16)); animation: star-in 1s 0.15s var(--spring) both; transform-origin: 100px 100px; }
 [data-theme="dark"] .mark__fill { filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.6)); }
 .mark__line {
   fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linejoin: round;
@@ -156,11 +156,11 @@ a { color: inherit; text-decoration: none; }
   animation: draw 1.4s 0.35s var(--ease) forwards;
 }
 .mark__line--b { animation-delay: 0.6s; }
-.mark__inner { fill: var(--laurel-soft); transform-origin: 100px 100px; animation: star-in 0.9s 0.9s var(--spring) both, breathe 6s 2s ease-in-out infinite; }
+.mark__inner { fill: var(--accent-soft); transform-origin: 100px 100px; animation: star-in 0.9s 0.9s var(--spring) both, breathe 6s 2s ease-in-out infinite; }
 .mark__letter {
   position: relative;
   font-family: "Kufi", "Plex", serif; font-weight: 600;
-  font-size: 62px; line-height: 1; color: var(--laurel);
+  font-size: 62px; line-height: 1; color: var(--accent);
   transform: translateY(-3px);
   animation: letter-in 0.8s 1.1s var(--spring) both;
 }
@@ -174,10 +174,28 @@ a { color: inherit; text-decoration: none; }
 .name {
   margin: 0;
   font-family: "Kufi", "Plex", serif; font-weight: 600;
-  font-size: clamp(38px, 11vw, 50px); line-height: 1.25; letter-spacing: 0;
+  font-size: clamp(38px, 11vw, 50px); line-height: 1.4; letter-spacing: 0;
+  word-spacing: 0.18em;
 }
-[data-lang="en"] .name { letter-spacing: -0.01em; }
-.tagline { margin: 8px 0 0; max-width: 30ch; color: var(--muted); font-size: 15.5px; }
+[data-lang="en"] .name { letter-spacing: -0.01em; word-spacing: 0; line-height: 1.25; }
+.tagline { margin: 8px 0 0; max-width: 32ch; color: var(--muted); font-size: 15.5px; text-wrap: balance; }
+
+.services {
+  list-style: none; margin: 16px 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+}
+.services li {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 34px; padding: 0 12px 0 13px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  font-size: 13.5px; font-weight: 500; color: var(--ink);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset;
+}
+[data-theme="dark"] .services li { box-shadow: none; }
+.services svg {
+  width: 17px; height: 17px; flex: none;
+  fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
 
 /* ---------- Brand marks ---------- */
 
@@ -210,23 +228,13 @@ a { color: inherit; text-decoration: none; }
   box-shadow: var(--shadow);
 }
 [dir="rtl"] .feature { padding: 16px 14px 16px 16px; }
-/* A single sheen crosses the card after it lands, then it stays still. */
-.feature::after {
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(105deg, transparent 35%, color-mix(in srgb, var(--gold) 16%, transparent) 50%, transparent 65%);
-  transform: translateX(-110%);
-  animation: sheen 1.6s 1.5s var(--ease) both;
-}
-[dir="rtl"] .feature::after { animation-name: sheen-rtl; }
-@keyframes sheen { to { transform: translateX(110%); } }
-@keyframes sheen-rtl { from { transform: translateX(110%); } to { transform: translateX(-110%); } }
 .feature__text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .feature__title { font-weight: 600; font-size: 17px; line-height: 1.35; }
 .feature__handle { color: var(--muted); font-size: 14px; unicode-bidi: isolate; text-align: start; }
 .feature__go {
   flex: none; width: 38px; height: 38px; border-radius: 50%;
   display: grid; place-items: center;
-  background: var(--laurel); color: var(--on-laurel);
+  background: var(--accent); color: var(--on-accent);
   transition: transform 0.45s var(--spring);
 }
 [dir="rtl"] .feature__go svg { transform: scaleX(-1); }
@@ -273,7 +281,9 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- ShamCash ---------- */
 
+/* The payment card speaks ShamCash's own blue, so customers know it at a glance. */
 .pay__card {
+  --accent: #344672; --on-accent: #FFFFFF; --accent-soft: #E4E9F6;
   position: relative; overflow: hidden;
   padding: 18px 18px 18px;
   border-radius: 26px;
@@ -281,31 +291,27 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
 }
+:root[data-theme="dark"] .pay__card { --accent: #8EA2E6; --on-accent: #0D1530; --accent-soft: #18203A; }
 /* A large faint star sits in the card's corner. */
 .pay__card::before {
   content: ""; position: absolute; width: 220px; height: 220px; inset-inline-end: -90px; top: -90px;
-  background: var(--laurel-soft); opacity: 0.6;
+  background: var(--accent-soft); opacity: 0.7;
   clip-path: polygon(50% 0%, 61.7% 21.7%, 85.4% 14.6%, 78.3% 38.3%, 100% 50%, 78.3% 61.7%, 85.4% 85.4%, 61.7% 78.3%, 50% 100%, 38.3% 78.3%, 14.6% 85.4%, 21.7% 61.7%, 0% 50%, 21.7% 38.3%, 14.6% 14.6%, 38.3% 21.7%);
   animation: spin 120s linear infinite;
 }
-.pay__head { position: relative; display: flex; gap: 12px; align-items: flex-start; }
-.pay__logo { flex: none; width: 40px; height: 40px; border-radius: 13px; display: grid; place-items: center; background: var(--laurel); color: var(--on-laurel); }
-.pay__logo svg { width: 20px; height: 20px; }
+.pay__head { position: relative; }
 .pay__title { margin: 0; font-weight: 600; font-size: 17px; line-height: 1.35; }
 .pay__note { margin: 2px 0 0; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
 
-.qr { position: relative; margin: 18px auto 16px; width: 236px; height: 236px; padding: 8px; }
-.qr img {
-  display: block; width: 220px; height: 220px; border-radius: 16px; background: #fff;
-  box-shadow: 0 0 0 1px rgba(30, 32, 22, 0.08), 0 10px 26px -16px rgba(30, 32, 22, 0.5);
+/* The code sits on a dark stage, the way the ShamCash app shows a shared code. */
+.qr {
+  position: relative; margin: 16px 0; padding: 22px 0 20px;
+  display: grid; place-items: center;
+  border-radius: 20px; background: #0B0F14;
+  background-image: radial-gradient(120% 80% at 50% 0%, rgba(116, 134, 224, 0.28), transparent 62%);
 }
-/* Four gold brackets frame the code, drawn in once it appears. */
-.qr__corner { position: absolute; width: 26px; height: 26px; border: 0 solid var(--gold); animation: bracket 0.7s 1.4s var(--spring) both; }
-.qr__corner--1 { top: 0; left: 0; border-top-width: 2.5px; border-left-width: 2.5px; border-top-left-radius: 14px; }
-.qr__corner--2 { top: 0; right: 0; border-top-width: 2.5px; border-right-width: 2.5px; border-top-right-radius: 14px; }
-.qr__corner--3 { bottom: 0; left: 0; border-bottom-width: 2.5px; border-left-width: 2.5px; border-bottom-left-radius: 14px; }
-.qr__corner--4 { bottom: 0; right: 0; border-bottom-width: 2.5px; border-right-width: 2.5px; border-bottom-right-radius: 14px; }
-@keyframes bracket { from { opacity: 0; transform: scale(1.35); } }
+.qr img { display: block; width: 200px; height: auto; animation: lift 0.8s 1.3s var(--spring) both; }
+@keyframes lift { from { opacity: 0; transform: translateY(10px) scale(0.97); } }
 
 .pay__number { position: relative; text-align: center; margin-bottom: 16px; }
 .pay__label { display: block; font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
@@ -323,7 +329,7 @@ a { color: inherit; text-decoration: none; }
   font-weight: 600; font-size: 15px;
   background: var(--surface-2); border: 1px solid var(--line);
 }
-.btn--solid { background: var(--laurel); color: var(--on-laurel); border-color: transparent; }
+.btn--solid { background: var(--accent); color: var(--on-accent); border-color: transparent; }
 .btn[disabled] { opacity: 0.6; cursor: progress; }
 .btn .i-check { display: none; }
 .btn.is-done .i-copy { display: none; }
